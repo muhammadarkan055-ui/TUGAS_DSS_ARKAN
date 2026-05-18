@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1">
+
+<title>SPK TOPSIS Wisata</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+<div class="logo">
+
+DSS TOPSIS
+
+</div>
+
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#wisata">
+Wisata
+</a></li>
+
+<li><a href="#kriteria">
+Kriteria
+</a></li>
+
+<li><a href="#hasilBox">
+Hasil
+</a></li>
+
+</ul>
+
+</nav>
+
+
+
+
+<header>
+
+<div class="hero">
+
+<h1>
+
+Sistem Pendukung Keputusan
+<span>TOPSIS</span>
+
+</h1>
+
+<p>
+
+Menentukan rekomendasi wisata terbaik
+berdasarkan biaya, jarak dan transportasi
+
+</p>
+
+
+<button onclick="scrollKriteria()">
+
+Mulai Sekarang
+
+</button>
+
+
+</div>
+
+</header>
+
+
+
+
+
+<section id="wisata">
+
+<h2>
+
+Destinasi Wisata
+
+</h2>
+
+
+<div class="container">
+
+
+<div class="card">
+
+<img src="images/wisata1.png">
+
+<div class="content">
+
+<h3>
+Rumah Adat Sungai Bering
+</h3>
+
+<p>
+Wisata budaya tradisional
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="images/wisata2.png">
+
+<div class="content">
+
+<h3>
+Alek Bakajang
+</h3>
+
+<p>
+Wisata alam populer
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="images/wisata3.png">
+
+<div class="content">
+
+<h3>
+Lembah Harau
+</h3>
+
+<p>
+Destinasi favorit wisatawan
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+<section id="kriteria">
+
+<div class="box">
+
+<h2>
+
+Pilih Kriteria
+
+</h2>
+
+
+
+<select id="jarak">
+
+<option value="5">
+0–20 KM
+</option>
+
+<option value="4">
+21–40 KM
+</option>
+
+<option value="3">
+41–60 KM
+</option>
+
+</select>
+
+
+
+<select id="biaya">
+
+<option value="5">
+0–10.000
+</option>
+
+<option value="4">
+11.000–20.000
+</option>
+
+<option value="3">
+>20.000
+</option>
+
+</select>
+
+
+
+<select id="transport">
+
+<option value="5">
+Motor
+</option>
+
+<option value="4">
+Mobil
+</option>
+
+<option value="3">
+Angkot
+</option>
+
+</select>
+
+
+
+<button onclick="proses()">
+
+Proses TOPSIS
+
+</button>
+
+
+
+<div id="hasilBox">
+
+
+<img id="hasilGambar">
+
+
+<h2 id="hasilNama"></h2>
+
+
+<p id="hasilDeskripsi"></p>
+
+
+<br>
+
+
+<b>
+
+Fasilitas:
+
+</b>
+
+
+<p id="hasilFasilitas"></p>
+
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+<footer>
+
+SPK TOPSIS © 2026
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
